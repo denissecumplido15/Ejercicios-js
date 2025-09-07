@@ -1,0 +1,21 @@
+// Ejercicio 3: Bloques de Código y Alcance
+
+// 1. Declara la variable `x` usando `let`
+let x =5
+// 2. Declara otra variable `x` usando `let` dentro del bloque
+if (true) {
+  let x =10
+  console.log(x); // ¿Qué valor esperas aquí? El 10 porque esta dentro del bloque
+}
+
+console.log(x); // ¿Qué valor esperas aquí? El 5 porque esta afuera del bloque
+
+// 4. Repite el ejercicio usando `const`
+const y=5
+
+if (true) {
+  const y=10
+  console.log(y); // ¿Qué valor esperas aquí? El 10 porque de definio dentro del bloque
+}
+
+console.log(y); // ¿Qué valor esperas aquí? El 5 porque esta afuera del bloque
